@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2BAE610CE5711A30B5E7D37A /* nick.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 36F000D95C309BE1A9B9BFFE /* nick.jpg */; };
+		36F9C1A01554576A35926962 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5CE8787028EFF620054F184 /* App.swift */; };
+		47EED53B7157D8BDD96959F3 /* emma.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 50C8B847B141F7B5ACE40BC8 /* emma.jpg */; };
+		83B905AFC4B62ED53323CDD2 /* DemoDinner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A666B4AF17A58987BF93DDF /* DemoDinner.swift */; };
+		845C059D9B98D5C2062885E6 /* anya.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D1DBFCB157E2334D032D5454 /* anya.jpg */; };
+		98D777B822F6F6A2D06F6AAD /* SpinWheelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66C25D43268C59AC64D0190 /* SpinWheelView.swift */; };
+		9E87C00E18C5EBE6DBD670D9 /* mira.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8100503B7AF7E6FA0EA61885 /* mira.jpg */; };
+		A952036475168A53437EA009 /* max.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 45C2BCFDFAF55FFCE11C161E /* max.jpg */; };
+		B53808D4A1BCEE8319945039 /* TelegramShell in Frameworks */ = {isa = PBXBuildFile; productRef = 7AB830915F2424C483D71D35 /* TelegramShell */; };
+		C461DC83A5415DB98FC7ADB7 /* ScenarioFingers.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9DDCD2D3147BBBC10936DA6 /* ScenarioFingers.swift */; };
+		E8F6664F0F8F45FA193D6476 /* DemoScenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56896D75A2DC3299CE963BC5 /* DemoScenario.swift */; };
+		F2AC4D7DB32B562E932C4742 /* CREDITS.md in Resources */ = {isa = PBXBuildFile; fileRef = 86A78A858765B924646D524D /* CREDITS.md */; };
+		FF0BA8BDD3C5D7833ACF742E /* SpinToDecideFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1649B8119484140CDED37777 /* SpinToDecideFeature.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		157D5352F127461CA330D3C7 /* TelegramShell */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TelegramShell; path = Vendor/TelegramShell; sourceTree = SOURCE_ROOT; };
+		1649B8119484140CDED37777 /* SpinToDecideFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpinToDecideFeature.swift; sourceTree = "<group>"; };
+		36F000D95C309BE1A9B9BFFE /* nick.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = nick.jpg; sourceTree = "<group>"; };
+		3A666B4AF17A58987BF93DDF /* DemoDinner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoDinner.swift; sourceTree = "<group>"; };
+		45C2BCFDFAF55FFCE11C161E /* max.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = max.jpg; sourceTree = "<group>"; };
+		50C8B847B141F7B5ACE40BC8 /* emma.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = emma.jpg; sourceTree = "<group>"; };
+		56896D75A2DC3299CE963BC5 /* DemoScenario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoScenario.swift; sourceTree = "<group>"; };
+		8100503B7AF7E6FA0EA61885 /* mira.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mira.jpg; sourceTree = "<group>"; };
+		86A78A858765B924646D524D /* CREDITS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CREDITS.md; sourceTree = "<group>"; };
+		A9DDCD2D3147BBBC10936DA6 /* ScenarioFingers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScenarioFingers.swift; sourceTree = "<group>"; };
+		B1AC5C1C7078C15EEE110F08 /* SpinToDecide.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SpinToDecide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C66C25D43268C59AC64D0190 /* SpinWheelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpinWheelView.swift; sourceTree = "<group>"; };
+		D1DBFCB157E2334D032D5454 /* anya.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = anya.jpg; sourceTree = "<group>"; };
+		E5CE8787028EFF620054F184 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2768B31E65F9AD2A7BD770C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B53808D4A1BCEE8319945039 /* TelegramShell in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		780E6DB3999B63E35837DFB0 /* Feature */ = {
+			isa = PBXGroup;
+			children = (
+				1649B8119484140CDED37777 /* SpinToDecideFeature.swift */,
+				C66C25D43268C59AC64D0190 /* SpinWheelView.swift */,
+			);
+			path = Feature;
+			sourceTree = "<group>";
+		};
+		8AA2B52B22DD42262AB2279A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E5CE8787028EFF620054F184 /* App.swift */,
+				3A666B4AF17A58987BF93DDF /* DemoDinner.swift */,
+				56896D75A2DC3299CE963BC5 /* DemoScenario.swift */,
+				A9DDCD2D3147BBBC10936DA6 /* ScenarioFingers.swift */,
+				A5C45D2B670B1E656AF7472D /* Avatars */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8F388D6C25E8C1049C4A0DAF /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				157D5352F127461CA330D3C7 /* TelegramShell */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		9469C894EB9A3D23DD8FDA20 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B1AC5C1C7078C15EEE110F08 /* SpinToDecide.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A5C45D2B670B1E656AF7472D /* Avatars */ = {
+			isa = PBXGroup;
+			children = (
+				D1DBFCB157E2334D032D5454 /* anya.jpg */,
+				86A78A858765B924646D524D /* CREDITS.md */,
+				50C8B847B141F7B5ACE40BC8 /* emma.jpg */,
+				45C2BCFDFAF55FFCE11C161E /* max.jpg */,
+				8100503B7AF7E6FA0EA61885 /* mira.jpg */,
+				36F000D95C309BE1A9B9BFFE /* nick.jpg */,
+			);
+			path = Avatars;
+			sourceTree = "<group>";
+		};
+		F6C35068CA327B5F2982EFCA = {
+			isa = PBXGroup;
+			children = (
+				8AA2B52B22DD42262AB2279A /* App */,
+				780E6DB3999B63E35837DFB0 /* Feature */,
+				8F388D6C25E8C1049C4A0DAF /* Packages */,
+				9469C894EB9A3D23DD8FDA20 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8275A091BAB93D0F7F5AED1E /* SpinToDecide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E3665581D23A364A9D2900D2 /* Build configuration list for PBXNativeTarget "SpinToDecide" */;
+			buildPhases = (
+				ACB57DB6440CCE78C1CA68B1 /* Sources */,
+				53DD916820D243665488758C /* Resources */,
+				2768B31E65F9AD2A7BD770C0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpinToDecide;
+			packageProductDependencies = (
+				7AB830915F2424C483D71D35 /* TelegramShell */,
+			);
+			productName = SpinToDecide;
+			productReference = B1AC5C1C7078C15EEE110F08 /* SpinToDecide.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F747DEF14EDA506499E2E86 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8275A091BAB93D0F7F5AED1E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5E89796DC202B605B00080CB /* Build configuration list for PBXProject "SpinToDecide" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F6C35068CA327B5F2982EFCA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BC9C06302C4E3978C6B0A830 /* XCLocalSwiftPackageReference "Vendor/TelegramShell" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9469C894EB9A3D23DD8FDA20 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8275A091BAB93D0F7F5AED1E /* SpinToDecide */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		53DD916820D243665488758C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2AC4D7DB32B562E932C4742 /* CREDITS.md in Resources */,
+				845C059D9B98D5C2062885E6 /* anya.jpg in Resources */,
+				47EED53B7157D8BDD96959F3 /* emma.jpg in Resources */,
+				A952036475168A53437EA009 /* max.jpg in Resources */,
+				9E87C00E18C5EBE6DBD670D9 /* mira.jpg in Resources */,
+				2BAE610CE5711A30B5E7D37A /* nick.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ACB57DB6440CCE78C1CA68B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36F9C1A01554576A35926962 /* App.swift in Sources */,
+				83B905AFC4B62ED53323CDD2 /* DemoDinner.swift in Sources */,
+				E8F6664F0F8F45FA193D6476 /* DemoScenario.swift in Sources */,
+				C461DC83A5415DB98FC7ADB7 /* ScenarioFingers.swift in Sources */,
+				FF0BA8BDD3C5D7833ACF742E /* SpinToDecideFeature.swift in Sources */,
+				98D777B822F6F6A2D06F6AAD /* SpinWheelView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		023F0EE960EAFE8F8EB29D1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "concept.spin-to-decide";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		382CF329455766CE1755DB7D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spin to Decide";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		56EE4A314CFEDCA6B9BC777F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "concept.spin-to-decide";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E72C545BB3E82F035DADC5E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Spin to Decide";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5E89796DC202B605B00080CB /* Build configuration list for PBXProject "SpinToDecide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				382CF329455766CE1755DB7D /* Debug */,
+				E72C545BB3E82F035DADC5E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E3665581D23A364A9D2900D2 /* Build configuration list for PBXNativeTarget "SpinToDecide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				023F0EE960EAFE8F8EB29D1E /* Debug */,
+				56EE4A314CFEDCA6B9BC777F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		BC9C06302C4E3978C6B0A830 /* XCLocalSwiftPackageReference "Vendor/TelegramShell" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/TelegramShell;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7AB830915F2424C483D71D35 /* TelegramShell */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TelegramShell;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8F747DEF14EDA506499E2E86 /* Project object */;
+}
